@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Music, Our Story</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,900&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ==============================
+       헤더 
+  =============================== -->
+  <header class="header-top-bar">
+    <div class="header-top-bar__inner">
+      <span>계원예술대학교</span>
+      <span class="header-top-bar__sep">|</span>
+      <span>디지털프로그래밍</span>
+    </div>
+  </header>
+
+  <nav class="header-nav">
+    <div class="header-nav__left">
+      <a href="#">노래소개</a>
+      <a href="#">노래찾기</a>
+      <a href="#">노래공유</a>
+    </div>
+    <div class="header-nav__right">
+      <a href="#">마이페이지</a>
+      <a href="#">회원가입</a>
+      <a href="#">로그인</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ==============================
+         히어로 섹션 (소정 담당)
+    =============================== -->
+    <section class="hero">
+      <div class="hero__bg-circle hero__bg-circle--large"></div>
+      <div class="hero__bg-circle hero__bg-circle--small"></div>
+
+      <div class="hero__vinyl-wrap">
+        <svg class="hero__vinyl" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="vinylGrad" cx="50%" cy="50%" r="50%">
+              <stop offset="0%"   stop-color="#1a1a10"/>
+              <stop offset="38%"  stop-color="#0e0e08"/>
+              <stop offset="100%" stop-color="#1c1c14"/>
+            </radialGradient>
+            <radialGradient id="labelGrad" cx="40%" cy="35%" r="60%">
+              <stop offset="0%"   stop-color="#e8d800"/>
+              <stop offset="100%" stop-color="#b8a800"/>
+            </radialGradient>
+            <radialGradient id="shineGrad" cx="35%" cy="30%" r="65%">
+              <stop offset="0%"   stop-color="rgba(255,255,255,0.06)"/>
+              <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+            </radialGradient>
+            <clipPath id="circleClip">
+              <circle cx="280" cy="280" r="270"/>
+            </clipPath>
+          </defs>
+          <circle cx="280" cy="280" r="270" fill="url(#vinylGrad)" />
+          <g clip-path="url(#circleClip)" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1">
+            <circle cx="280" cy="280" r="250"/><circle cx="280" cy="280" r="235"/>
+            <circle cx="280" cy="280" r="220"/><circle cx="280" cy="280" r="205"/>
+            <circle cx="280" cy="280" r="190"/><circle cx="280" cy="280" r="175"/>
+            <circle cx="280" cy="280" r="160"/><circle cx="280" cy="280" r="148"/>
+            <circle cx="280" cy="280" r="136"/>
+          </g>
+          <ellipse cx="310" cy="250" rx="120" ry="180" fill="rgba(0,0,0,0.35)" clip-path="url(#circleClip)"/>
+          <circle cx="280" cy="280" r="270" fill="url(#shineGrad)" />
+          <circle cx="280" cy="280" r="95"  fill="url(#labelGrad)" />
+          <line x1="235" y1="262" x2="325" y2="262" stroke="rgba(100,80,0,0.35)" stroke-width="1"/>
+          <line x1="232" y1="270" x2="328" y2="270" stroke="rgba(100,80,0,0.25)" stroke-width="0.7"/>
+          <line x1="235" y1="278" x2="325" y2="278" stroke="rgba(100,80,0,0.25)" stroke-width="0.7"/>
+          <line x1="238" y1="286" x2="322" y2="286" stroke="rgba(100,80,0,0.2)"  stroke-width="0.7"/>
+          <line x1="242" y1="294" x2="318" y2="294" stroke="rgba(100,80,0,0.18)" stroke-width="0.7"/>
+          <circle cx="280" cy="280" r="10"  fill="#0e0e08" />
+          <circle cx="280" cy="280" r="5"   fill="#1a1a12" />
+          <circle cx="280" cy="280" r="2.5" fill="white" opacity="0.8"/>
+        </svg>
+      </div>
+
+      <div class="hero__content">
+        <div class="hero__music-stack">
+          <span class="hero__music-line hero__music-line--1">MUSIC</span>
+          <span class="hero__music-line hero__music-line--2">MUSIC</span>
+          <span class="hero__music-line hero__music-line--3">MUSIC</span>
+          <span class="hero__music-line hero__music-line--4">MUSIC</span>
+          <span class="hero__music-line hero__music-line--5">MUSIC</span>
+        </div>
+        <div class="hero__slogan">
+          <p class="hero__slogan-en">"Our Music, Our Story"</p>
+          <p class="hero__slogan-ko">"당신의 플레이리스트에 더하고 싶은 노래들"</p>
+          <div class="hero__deco-lines">
+            <div class="hero__deco-line"></div>
+            <div class="hero__deco-line"></div>
+            <div class="hero__deco-line"></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero__music-note">𝄞</div>
+    </section>
+
+
+    <!-- ==============================
+         음악 광고 소개 섹션 (소정 담당)
+    =============================== -->
+    <section class="music-about-wrap">
+      <div class="music-about-section">
+        <div class="header-group">
+          <h2 class="mab-title">우리의 음악을 소개합니다</h2>
+          <div class="yellow-bar"></div>
+          <p class="mab-subtitle">
+            음악을 사랑하는 4명의 팀원이 모여 각자의 음악적 취향과 감성을 공유합니다.<br>
+            서로 다른 장르, 다양한 감정이 담긴 노래들을 만나보세요.
+          </p>
+        </div>
+        <div class="capsule-container">
+          <div class="capsule-bg">
+            <div class="capsule-item">
+              <div class="circle-icon">❤️</div>
+              <h3>공감</h3>
+              <p>선율 속에서 서로의<br>감정과 경험을 이해합니다</p>
+            </div>
+            <div class="capsule-item">
+              <div class="circle-icon">🎧</div>
+              <h3>공유</h3>
+              <p>숨겨진 명곡과 최애 곡을<br>자유롭게 나눕니다</p>
+            </div>
+            <div class="capsule-item">
+              <div class="circle-icon">💬</div>
+              <h3>소통</h3>
+              <p>음악이라는 언어로<br>더 깊이 이야기합니다</p>
+            </div>
+          </div>
+        </div>
+        <div class="main-feature-container">
+          <div class="graphic-side">
+            <div class="giant-ellipse-bg">
+              <ul class="selling-points">
+                <li><span>✔</span> 매일 업데이트되는 리스트</li>
+                <li><span>✔</span> 취향 저격 알고리즘 추천</li>
+                <li><span>✔</span> 광고 없는 몰입</li>
+              </ul>
+            </div>
+            <div class="giant-circle-front">
+              <div class="lp-inner">🎵</div>
+            </div>
+          </div>
+          <div class="text-side">
+            <h3 class="feature-title">Find the<br>best tracks.</h3>
+            <p class="feature-desc">우리는 단순한 스트리밍을 넘어, 당신의 일상에 딱 맞는 배경음악을 찾아내고 연결하는 음악 공동체입니다.</p>
+            <div class="stats-box">
+              <div class="stat-item">
+                <div class="stat-num">+320k</div>
+                <div class="stat-label">공유된 플레이리스트</div>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat-item">
+                <div class="stat-num">+45k</div>
+                <div class="stat-label">함께하는 음악 메이트</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==============================
+         팝업 소개 섹션 (초원 담당)
+    =============================== -->
+    <section class="about" id="about-section">
+      <div class="about__header">
+        <h2>우리는 누구인가</h2>
+        <p>음악을 사랑하는 4명의 팀원이 모여 각자의 음악적 취향과 감성을 공유합니다.<br>
+           팝업을 모두 닫으면 우리가 좋아하는 노래들을 만날 수 있어요.</p>
+      </div>
+
+      <div class="about__popup-stage" id="popup-stage">
+        <div class="about__counter" id="popup-counter">
+          남은 창 <span id="popup-cnt">3</span>
+        </div>
+
+        <div class="about__popup" id="pop1">
+          <div class="about__popup-bar">
+            <span class="about__popup-bar-title">공감 — Empathy</span>
+            <div class="about__popup-btns">
+              <button class="about__popup-btn" aria-label="최소화">&#8210;</button>
+              <button class="about__popup-btn about__popup-btn--close" aria-label="닫기" onclick="closePopup('pop1')">&#10005;</button>
+            </div>
+          </div>
+          <div class="about__popup-body">
+            <i class="fa-regular fa-heart about__popup-icon"></i>
+            <h3>공감</h3>
+            <p>음악을 통해 서로의 감정과<br>경험을 이해합니다</p>
+          </div>
+        </div>
+
+        <div class="about__popup" id="pop2" style="top:70px; left:calc(50% - 140px); z-index:12;">
+          <div class="about__popup-bar">
+            <span class="about__popup-bar-title">공유 — Sharing</span>
+            <div class="about__popup-btns">
+              <button class="about__popup-btn" aria-label="최소화">&#8210;</button>
+              <button class="about__popup-btn about__popup-btn--close" aria-label="닫기" onclick="closePopup('pop2')">&#10005;</button>
+            </div>
+          </div>
+          <div class="about__popup-body">
+            <i class="fa-solid fa-share-nodes about__popup-icon"></i>
+            <h3>공유</h3>
+            <p>좋아하는 음악을<br>자유롭게 나눕니다</p>
+          </div>
+        </div>
+
+        <div class="about__popup" id="pop3" style="top:130px; left:calc(60% - 60px); z-index:13;">
+          <div class="about__popup-bar">
+            <span class="about__popup-bar-title">소통 — Connection</span>
+            <div class="about__popup-btns">
+              <button class="about__popup-btn" aria-label="최소화">&#8210;</button>
+              <button class="about__popup-btn about__popup-btn--close" aria-label="닫기" onclick="closePopup('pop3')">&#10005;</button>
+            </div>
+          </div>
+          <div class="about__popup-body">
+            <i class="fa-solid fa-users about__popup-icon"></i>
+            <h3>소통</h3>
+            <p>음악적 취향을 통해<br>더 깊이 연결됩니다</p>
+          </div>
+        </div>
+
+        <div class="about__done" id="about-done">
+          <i class="fa-solid fa-music about__done-icon"></i>
+          <h2>모두 읽으셨군요!</h2>
+          <p>이제 우리가 좋아하는 노래들을<br>만나러 가볼까요?</p>
+          <a href="#songs-section" class="about__done-btn">노래 보러 가기 ↓</a>
+        </div>
+
+        <div class="about__blocked" id="about-blocked">
+          <span class="about__blocked-label">팝업을 모두 닫아주세요</span>
+          <span class="about__blocked-arrow">↓</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==============================
+         노래 소개 섹션 (승리 담당)
+    =============================== -->
+    <section class="songs" id="songs-section">
+      <div class="songs__container">
+        <div class="songs__header">
+          <h1>우리가 좋아하는 노래</h1>
+          <p>각 팀원이 선택한 특별한 곡들을 소개합니다</p>
+        </div>
+        <div class="songs__card-grid">
+
+          <div class="songs__card">
+            <div class="songs__lp-area">
+              <div class="songs__lp-disk"><div class="songs__lp-label"></div></div>
+            </div>
+            <div class="songs__card-content">
+              <div class="songs__author">👤 박소정</div>
+              <h2 class="songs__title">Bohemian Rhapsody</h2>
+              <div class="songs__artist">Queen</div>
+              <span class="songs__tag">Rock</span>
+              <p class="songs__description">이 곡은 록의 전설이자 음악의 혁명입니다. 복잡한 구성과 감정의 깊이가 언제나 저를 감동시킵니다.</p>
+            </div>
+          </div>
+
+          <div class="songs__card">
+            <div class="songs__lp-area">
+              <div class="songs__lp-disk"><div class="songs__lp-label"></div></div>
+            </div>
+            <div class="songs__card-content">
+              <div class="songs__author">👤 이초원</div>
+              <h2 class="songs__title">Blinding Lights</h2>
+              <div class="songs__artist">The Weeknd</div>
+              <span class="songs__tag">Synth-pop</span>
+              <p class="songs__description">80년대 신스팝의 향수와 현대적 감각이 완벽하게 조화된 곡. 밤거리를 달릴 때 듣기 좋습니다.</p>
+            </div>
+          </div>
+
+          <div class="songs__card">
+            <div class="songs__lp-area">
+              <div class="songs__lp-disk"><div class="songs__lp-label"></div></div>
+            </div>
+            <div class="songs__card-content">
+              <div class="songs__author">👤 탁승리</div>
+              <h2 class="songs__title">Imagine</h2>
+              <div class="songs__artist">John Lennon</div>
+              <span class="songs__tag">Pop</span>
+              <p class="songs__description">평화와 희망의 메시지가 담긴 영원한 명곡. 간단한 멜로디 속에 깊은 의미가 있습니다.</p>
+            </div>
+          </div>
+
+          <div class="songs__card">
+            <div class="songs__lp-area">
+              <div class="songs__lp-disk"><div class="songs__lp-label"></div></div>
+            </div>
+            <div class="songs__card-content">
+              <div class="songs__author">👤 하은수</div>
+              <h2 class="songs__title">Shape of You</h2>
+              <div class="songs__artist">Ed Sheeran</div>
+              <span class="songs__tag">Pop</span>
+              <p class="songs__description">중독성 있는 리듬과 따뜻한 보컬이 매력적인 곡. 기분이 좋아지고 싶을 때 듣습니다.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==============================
+         공유 탑100 섹션 (은수 담당)
+    =============================== -->
+    <section class="share-section" id="share-section">
+
+      <div class="share-search-wrap fade-up">
+        <svg class="share-search-icon" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+        </svg>
+        <input class="share-search-input" id="searchInput" type="text" placeholder="노래 제목이나 아티스트를 검색하세요..."/>
+        <button class="share-search-btn" onclick="shareSearch()">공유하기</button>
+      </div>
+
+      <div class="fade-up">
+        <div class="share-recent-label">최근 공유된 노래</div>
+        <div class="share-recent-tags" id="recentTags">
+          <div class="share-recent-tag"><span class="share-tag-dot"></span>Bohemian Rhapsody</div>
+          <div class="share-recent-tag"><span class="share-tag-dot"></span>Blinding Lights</div>
+          <div class="share-recent-tag"><span class="share-tag-dot"></span>Imagine</div>
+          <div class="share-recent-tag"><span class="share-tag-dot"></span>Shape of You</div>
+          <div class="share-recent-tag"><span class="share-tag-dot"></span>Dynamite</div>
+          <div class="share-recent-tag"><span class="share-tag-dot"></span>Butter</div>
+        </div>
+      </div>
+
+      <div class="fade-up">
+        <div class="share-top100-header">
+          <div class="share-top100-title">공유 탑100</div>
+          <div class="share-slider-arrows">
+            <button class="share-arrow-btn" id="prevBtn" onclick="slide(-1)" aria-label="이전">&#8592;</button>
+            <button class="share-arrow-btn" id="nextBtn" onclick="slide(1)"  aria-label="다음">&#8594;</button>
+          </div>
+        </div>
+        <div class="share-slider-outer">
+          <div class="share-slider-track" id="sliderTrack"></div>
+        </div>
+        <div class="share-slider-dots" id="sliderDots"></div>
+      </div>
+
+    </section>
+
+
+
+  <!-- ==============================
+       푸터 
+  =============================== -->
+  <footer class="footer">
+    <div class="footer__body">
+      <div class="footer__left">
+        <p class="footer__slogan">Let's share<br>our favorite songs!</p>
+        <div class="footer__bubbles">
+          <div class="footer__bubble footer__bubble--1"></div>
+          <div class="footer__bubble footer__bubble--2"></div>
+          <div class="footer__bubble footer__bubble--3"></div>
+          <div class="footer__bubble footer__bubble--4"></div>
+        </div>
+      </div>
+      <div class="footer__divider"></div>
+      <div class="footer__right">
+        <div class="footer__col">
+          <h4 class="footer__col-title">바로가기</h4>
+          <ul>
+            <li><a href="#">소개</a></li>
+            <li><a href="#">노래</a></li>
+            <li><a href="#">공유</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__col-title">연락처</h4>
+          <ul>
+            <li><span class="footer__contact-label">이메일:</span></li>
+            <li><span class="footer__contact-label">전화번호:</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>계원예술대학교</span>
+      <span class="footer__bottom-sep">|</span>
+      <span>디지털 프로그래밍</span>
+    </div>
+  </footer>
+
+   <!-- ==============================
+         공유 CTA 섹션 
+    =============================== -->
+   
+
+  <script>
+    /* ── 팝업 ── */
+    let remaining = 3;
+    function closePopup(id) {
+      document.getElementById(id).classList.add('about__popup--gone');
+      remaining--;
+      document.getElementById('popup-cnt').textContent = remaining;
+      if (remaining === 0) {
+        document.getElementById('about-blocked').style.display = 'none';
+        document.getElementById('popup-counter').style.display = 'none';
+        document.getElementById('about-done').classList.add('about__done--visible');
+      }
+    }
+
+    /* ── 탑100 데이터 ── */
+    const songs = [
+      { rank:1,  title:'Bohemian Rhapsody',   artist:'Queen',         tag:'Rock',      shares:12840, desc:'록의 전설이자 음악의 혁명. 복잡한 구성과 감정의 깊이가 언제나 감동을 줍니다.' },
+      { rank:2,  title:'Blinding Lights',      artist:'The Weeknd',    tag:'Synth-pop', shares:11230, desc:'80년대 신스팝의 향수와 현대적 감각이 완벽하게 조화된 곡입니다.' },
+      { rank:3,  title:'Imagine',              artist:'John Lennon',   tag:'Pop',       shares:10980, desc:'평화와 희망의 메시지가 담긴 영원한 명곡입니다.' },
+      { rank:4,  title:'Shape of You',         artist:'Ed Sheeran',    tag:'Pop',       shares:9870,  desc:'중독성 있는 리듬과 따뜻한 보컬이 매력적인 곡입니다.' },
+      { rank:5,  title:'Dynamite',             artist:'BTS',           tag:'K-Pop',     shares:9540,  desc:'에너지 넘치는 멜로디와 밝은 가사가 하루를 활기차게 만들어줍니다.' },
+      { rank:6,  title:'Butter',               artist:'BTS',           tag:'K-Pop',     shares:9120,  desc:'부드럽고 매끄러운 팝 사운드가 인상적인 곡입니다.' },
+      { rank:7,  title:'Stay With Me',         artist:'Sam Smith',     tag:'Soul',      shares:8760,  desc:'감정을 울리는 목소리와 절절한 가사가 마음에 파고드는 발라드입니다.' },
+      { rank:8,  title:'Bad Guy',              artist:'Billie Eilish', tag:'Alt-Pop',   shares:8430,  desc:'독특한 분위기와 낮고 매혹적인 보컬이 특별한 곡입니다.' },
+      { rank:9,  title:'Levitating',           artist:'Dua Lipa',      tag:'Disco-Pop', shares:8100,  desc:'신나는 디스코 팝 리듬으로 몸이 절로 움직이게 만드는 곡입니다.' },
+      { rank:10, title:'Watermelon Sugar',     artist:'Harry Styles',  tag:'Pop',       shares:7860,  desc:'여름 감성의 경쾌한 팝 넘버. 밝고 달콤한 기분을 선사합니다.' },
+      { rank:11, title:'Peaches',              artist:'Justin Bieber', tag:'R&B',       shares:7540,  desc:'부드럽고 따뜻한 R&B 사운드가 드라이브에 딱인 곡입니다.' },
+      { rank:12, title:'Permission to Dance',  artist:'BTS',           tag:'K-Pop',     shares:7230,  desc:'긍정적인 에너지와 신나는 비트로 듣는 이를 춤추게 만드는 곡입니다.' },
+    ];
+
+    const CARDS_PER_PAGE = 4;
+    let currentIndex = 0;
+    const maxIndex = Math.ceil(songs.length / CARDS_PER_PAGE) - 1;
+
+    const track = document.getElementById('sliderTrack');
+    songs.forEach(s => {
+      track.innerHTML += `
+        <div class="share-song-card">
+          <div class="share-song-thumb"><div class="share-song-thumb-circle"></div></div>
+          <div class="share-song-body">
+            <div class="share-song-rank"># ${s.rank}</div>
+            <div class="share-song-title">${s.title}</div>
+            <div class="share-song-artist">${s.artist}</div>
+            <span class="share-song-tag">${s.tag}</span>
+            <div class="share-song-desc">${s.desc}</div>
+            <div class="share-song-shares">♪ <span>${s.shares.toLocaleString()}</span>회 공유됨</div>
+          </div>
+        </div>`;
+    });
+
+    const dotsEl = document.getElementById('sliderDots');
+    for (let i = 0; i <= maxIndex; i++) {
+      dotsEl.innerHTML += `<div class="share-slider-dot${i===0?' active':''}" onclick="goTo(${i})"></div>`;
+    }
+
+    function updateSlider() {
+      const card  = track.querySelector('.share-song-card');
+      const cardW = card.offsetWidth + 20;
+      track.style.transform = `translateX(-${currentIndex * CARDS_PER_PAGE * cardW}px)`;
+      document.getElementById('prevBtn').disabled = currentIndex === 0;
+      document.getElementById('nextBtn').disabled = currentIndex === maxIndex;
+      document.querySelectorAll('.share-slider-dot').forEach((d, i) =>
+        d.classList.toggle('active', i === currentIndex));
+    }
+    function slide(dir) {
+      currentIndex = Math.max(0, Math.min(maxIndex, currentIndex + dir));
+      updateSlider();
+    }
+    function goTo(idx) { currentIndex = idx; updateSlider(); }
+    updateSlider();
+
+    /* ── 검색 → 태그 추가 ── */
+    function shareSearch() {
+      const input = document.getElementById('searchInput');
+      const val   = input.value.trim();
+      if (!val) return;
+      const tags = document.getElementById('recentTags');
+      const tag  = document.createElement('div');
+      tag.className = 'share-recent-tag share-tag-new';
+      tag.innerHTML = `<span class="share-tag-dot"></span>${val}`;
+      tags.prepend(tag);
+      const all = tags.querySelectorAll('.share-recent-tag');
+      if (all.length > 8) all[all.length - 1].remove();
+      input.value = '';
+    }
+    document.getElementById('searchInput').addEventListener('keydown', e => {
+      if (e.key === 'Enter') shareSearch();
+    });
+
+    /* ── 스크롤 페이드인 ── */
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
